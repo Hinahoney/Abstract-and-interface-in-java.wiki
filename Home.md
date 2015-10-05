@@ -15,13 +15,13 @@ An interface is a reference type in Java, it is similar to class, it is a collec
 Writing an interface is similar to writing a class. But a class describes the attributes and behaviours of an object. And an interface contains behaviours that a class implements.
 An interface is similar to a class in the following ways:
 
-    An interface can contain any number of methods.
+* An interface can contain any number of methods.
 
-    An interface is written in a file with a .java extension, with the name of the interface matching the name of the file.
+* An interface is written in a file with a .java extension, with the name of the interface matching the name of the file.
 
-    The byte code of an interface appears in a .class file.
+* The byte code of an interface appears in a .class file.
 
-    Interfaces appear in packages, and their corresponding bytecode file must be in a directory structure that matches the package name.
+* Interfaces appear in packages, and their corresponding bytecode file must be in a directory structure that matches the package name.
 
 However, an interface is different from a class in several ways, including:
 
